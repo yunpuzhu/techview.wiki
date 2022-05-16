@@ -6,19 +6,4 @@ API TESTING is a software testing type that validates Application Programming In
 ![API Testing](https://www.guru99.com/images/1-2015/api_testing.png)
 
 ### Difference between API testing and Unit testing
-
-Unit testing	API testing
-Developers perform it
-Testers perform it
-Separate functionality is tested
-End to end functionality is tested
-A developer can access the source code
-Testers cannot access the source code
-UI testing is also involved
-Only API functions are tested
-Only basic functionalities are tested
-All functional issues are tested
-Limited in scope
-Broader in scope
-Usually ran before check-in
-Ran after build is created
+![Unit Testing vs API Testing](https://user-images.githubusercontent.com/10374186/168688653-a33cf12c-9a37-4e5a-9f4d-8cdce4c3e28a.png)
