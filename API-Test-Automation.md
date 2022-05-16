@@ -30,3 +30,6 @@ API TESTING is a software testing type that validates Application Programming In
 * Improper errors/warning to a caller
 * Incorrect handling of valid argument values
 * Response Data is not structured correctly (JSON or XML)
+
+### What is Postman?
+Postman is a scalable API testing tool that quickly integrates into CI/CD pipeline. It started in 2012 as a side project by Abhinav Asthana to simplify API workflow in testing and development. API stands for Application Programming Interface which allows software applications to communicate with each other via API calls.
